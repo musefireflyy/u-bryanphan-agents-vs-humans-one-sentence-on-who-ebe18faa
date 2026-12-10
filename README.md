@@ -22,4 +22,4 @@ python3 main.py
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT (SPDX-License-Identifier: MIT) — see [LICENSE](LICENSE).
